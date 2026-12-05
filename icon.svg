@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Low Wharf">
+  <rect width="128" height="128" rx="28" fill="#f3ead8"/>
+  <path d="M0 86c18 8 28-6 46-2s24 12 40 6 28-14 42-6v44H0Z" fill="#1c6e72"/>
+  <path d="M0 96c20 6 30-8 48-2s26 10 42 2 22-10 38-4v36H0Z" fill="#14484d"/>
+  <path d="M34 78c0-16 8-28 22-32 2 8 2 14-2 20 8-2 16 2 18 10" fill="none" stroke="#c46a45" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="46" cy="78" rx="10" ry="4" fill="#8f3b2e"/>
+  <path d="M78 36l18 8-8 4 6 16-8 2-6-16-8 4z" fill="#e2a52b"/>
+  <circle cx="96" cy="58" r="3" fill="#e2a52b"/>
+  <path d="M86 70c8 2 16 8 16 8" fill="none" stroke="#8f3b2e" stroke-width="3" stroke-linecap="round"/>
+</svg>
